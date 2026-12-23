@@ -1,0 +1,51 @@
+name: echess
+description: eChess
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.7.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+    
+  flutter_launcher_icons: "^0.9.0"
+  stockfish: ^0.1.0
+  flutter_blue: ^0.8.0
+  animations: ^2.0.0
+  semaphore: ^0.2.0
+  state_machine: ^2.2.0
+  flutter_svg: ^0.21.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+    
+flutter_icons:
+  image_path: "assets/ic_launcher.png" 
+  android: true
+  ios: true
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/bluetooth-logo.svg
+    - assets/ic_launcher.png
+    - assets/logo.png
+    - assets/chess_pieces/b_k.png
+    - assets/chess_pieces/w_k.png
+    - assets/chess_pieces/b_r.png
+    - assets/chess_pieces/w_r.png
+    - assets/chess_pieces/b_b.png
+    - assets/chess_pieces/w_b.png
+    - assets/chess_pieces/b_n.png
+    - assets/chess_pieces/w_n.png
+    - assets/chess_pieces/b_p.png
+    - assets/chess_pieces/w_p.png
+    - assets/chess_pieces/b_q.png
+    - assets/chess_pieces/w_q.png
